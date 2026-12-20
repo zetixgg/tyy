@@ -25,7 +25,7 @@ from telegram.ext import (
 
 import stripe_checker as checker
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9293066799:AAEbnJkKFUVjlVCPAXdo6GM_ZDGFoJ-_nQk")
 PORT = int(os.environ.get("PORT", 8080))
 WEBHOOK_URL = os.environ.get("WEBHOOK_URL", "")
 CREDIT = "Credits By:@Poriot_ke"
